@@ -34,10 +34,10 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <br />
 
-<!-- ==================== SYSTEM PROFILE & CODING GIF ==================== -->
+<!-- ==================== SYSTEM PROFILE & GITHUB-HOSTED GIF ==================== -->
 ## ⚡ `whoami` — System Architecture & Developer Identity
 
-<img align="right" alt="Coding Cyberpunk Animation" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img align="right" alt="Coding Animation" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
 Hi, I'm **Ahtesham Khan** — an **Electrical & Electronics Engineering (EEE)** undergrad at **PSN College of Engineering and Technology (PSNCET)** who builds across the entire computing stack: from **bare-metal microcontrollers & Verilog RTL** all the way up to **distributed cloud backends & reactive web interfaces**.
 
