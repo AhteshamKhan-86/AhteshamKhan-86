@@ -1,13 +1,18 @@
-<!-- ==================== ANIMATED HEADER BANNER ==================== -->
+<!-- ==================== ANIMATED CYBER HEADER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00f0ff&height=200&section=header&text=AHTESHAM%20KHAN&fontSize=55&fontColor=0d1117&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20Developer%20%7C%20Embedded%20IoT%20%26%20VLSI%20Engineer&descAlignY=60&descSize=18" width="100%" />
-</div>
 
-<!-- ==================== DYNAMIC TYPING BANNER (FIXED WIDTH) ==================== -->
-<div align="center">
-  <a href="https://github.com/AhteshamKhan-86">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F0FF&center=true&vcenter=true&width=680&lines=Full-Stack+MERN+%26+Backend+Architect;Building+ESP32+%26+Embedded+IoT+Systems;Exploring+Verilog+HDL+%26+VLSI+Design;Google+Student+Ambassador+2026+%F0%9F%8C%9F;Debugging+with+Chai+%26+Memes+%E2%98%95%E2%9A%A1" alt="Typing SVG" />
-  </a>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+# ⚡ AHTESHAM KHAN ⚡
+### **Full-Stack MERN Architect | Embedded IoT & VLSI Systems Engineer**
+
+*Bridging bare-metal hardware with scalable cloud software.*
+
+<!-- Dynamic Typing Banner (Fixed Width - No Cutoff) -->
+<a href="https://github.com/AhteshamKhan-86">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F0FF&center=true&vcenter=true&width=680&lines=Full-Stack+MERN+%26+Backend+Architect;Building+ESP32+%26+Embedded+IoT+Systems;Exploring+Verilog+HDL+%26+VLSI+Design;Google+Student+Ambassador+2026+%F0%9F%8C%9F;Debugging+with+Chai+%26+Memes+%E2%98%95%E2%9A%A1" alt="Typing SVG" />
+</a>
+
 </div>
 
 <br />
@@ -38,11 +43,10 @@
 
 <img align="right" alt="Coding Animation" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
-Hi, I'm **Ahtesham Khan** — an **Electrical & Electronics Engineering (EEE)** undergrad at **PSN College of Engineering and Technology (PSNCET)** who builds across the entire computing stack: from **bare-metal microcontrollers & Verilog RTL** all the way up to **distributed cloud backends & reactive web interfaces**.
+Hi, I'm **Ahtesham Khan** — an **Electrical & Electronics Engineering (EEE)** who builds across the entire computing stack: from **bare-metal microcontrollers ** all the way up to **distributed cloud backends & reactive web interfaces**.
 
 - 🌐 **Full-Stack Engineering:** Architecting RESTful APIs, MVC backends, authentication systems, and high-speed React frontends.
 - 📡 **Embedded & Industrial IoT:** Building low-latency wireless networks using **ESP32 (ESP-NOW)**, **Arduino**, **Raspberry Pi**, and **Python** control servers.
-- 🔬 **Semiconductor & VLSI:** Writing and simulating digital hardware modules in **Verilog HDL** (EDA Playground / Icarus Verilog) and power electronics circuits in **PSIM & LabVIEW**.
 - 🌟 **Community & Leadership:** Serving as a **Google Student Ambassador (2026)**, organizing tech sessions, and shipping open-source packages to **npm**.
 
 ```javascript
@@ -60,7 +64,6 @@ const AhteshamKhan = {
     currentFocus: [
         "Scalable Full-Stack Systems & Cloud Storage Architecture",
         "Hardware-Software Integration & Smart Grid Automation",
-        "RTL Design & Semiconductor Verification Fundamentals"
     ],
     fuel: "Strong Chai ☕ + Late Night Debugging ⚡"
 };
