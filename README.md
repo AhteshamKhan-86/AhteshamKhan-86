@@ -3,8 +3,8 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-# ⚡ AHTESHAM KHAN ⚡
-### **Full-Stack MERN Architect | Embedded IoT & VLSI Systems Engineer**
+# 👾 AHTESHAM KHAN 
+### **Full-Stack MERN Architect | Embedded  & IoT Systems Engineer**
 
 *Bridging bare-metal hardware with scalable cloud software.*
 
@@ -59,7 +59,7 @@ const AhteshamKhan = {
         backend: ["Node.js", "Express.js v5", "Python", "REST APIs", "MVC Pattern"],
         database: ["MongoDB", "Mongoose", "MongoDB Replica Sets", "Schema Validation"],
         cloudAndOS: ["AWS EC2", "Ubuntu Linux", "Windows 11", "Vercel", "Netlify", "Git"],
-        embeddedAndVLSI: ["ESP32", "ESP-NOW", "Arduino", "Raspberry Pi", "C", "Verilog HDL"]
+        embeddedAndVLSI: ["ESP32", "ESP-NOW", "Arduino", "Raspberry Pi"]
     },
     currentFocus: [
         "Scalable Full-Stack Systems & Cloud Storage Architecture",
