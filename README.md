@@ -1,32 +1,31 @@
-<!-- ==================== ANIMATED CYBERPUNK HEADER ==================== -->
+<!-- ==================== ANIMATED HEADER BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:002b5c,70:0066cc,100:00f0ff&height=240&section=header&text=AHTESHAM%20KHAN&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20MERN%20Architect%20%7C%20Embedded%20IoT%20%26%20VLSI%20Systems%20Engineer&descAlignY=58&descSize=19" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00f0ff&height=200&section=header&text=AHTESHAM%20KHAN&fontSize=55&fontColor=0d1117&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20Developer%20%7C%20Embedded%20IoT%20%26%20VLSI%20Engineer&descAlignY=60&descSize=18" width="100%" />
 </div>
 
-<!-- ==================== DYNAMIC TYPING BANNER ==================== -->
+<!-- ==================== DYNAMIC TYPING BANNER (FIXED WIDTH) ==================== -->
 <div align="center">
   <a href="https://github.com/AhteshamKhan-86">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=00F0FF&center=true&vcenter=true&width=820&lines=Full-Stack+MERN+Developer+%26+Backend+Systems+Architect;Engineering+Wireless+ESP32+%26+Embedded+IoT+Networks;Designing+Digital+Logic+with+Verilog+HDL+%26+RTL;Google+Student+Ambassador+2026+%7C+Open-Source+Builder;Debugging+Hardware+%26+Code+with+Chai+%26+Memes+%E2%98%95%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F0FF&center=true&vcenter=true&width=680&lines=Full-Stack+MERN+%26+Backend+Architect;Building+ESP32+%26+Embedded+IoT+Systems;Exploring+Verilog+HDL+%26+VLSI+Design;Google+Student+Ambassador+2026+%F0%9F%8C%9F;Debugging+with+Chai+%26+Memes+%E2%98%95%E2%9A%A1" alt="Typing SVG" />
   </a>
 </div>
 
 <br />
 
-<!-- ==================== LIVE METRICS & SOCIAL MATRIX ==================== -->
+<!-- ==================== LIVE METRICS & CLEAN SOCIAL BADGES ==================== -->
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AhteshamKhan-86&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/AhteshamKhan-86?style=for-the-badge&color=00f0ff&labelColor=0d1117&logo=github)
-![GitHub Stars](https://img.shields.io/github/stars/AhteshamKhan-86?style=for-the-badge&color=00f0ff&labelColor=0d1117&logo=github)
-![Public Repos](https://img.shields.io/badge/Repositories-Active_Builder-00f0ff?style=for-the-badge&labelColor=0d1117&logo=git)
+![GitHub Followers](https://img.shields.io/github/followers/AhteshamKhan-86?style=for-the-badge&color=00f0ff&logo=github)
+![GitHub Stars](https://img.shields.io/github/stars/AhteshamKhan-86?style=for-the-badge&color=00f0ff&logo=github)
 
 <br /><br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/in/ahtesham-khan-511290375)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117)](https://instagram.com/ahteshamkhan86)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117)](https://x.com/@AhteshamKh19152)
-[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white&labelColor=0d1117)](https://mastodon.social/@Ahtesham%20Khan)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:ahteshamkhan5235@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahtesham-khan-511290375)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ahteshamkhan86)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/@AhteshamKh19152)
+[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@Ahtesham%20Khan)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahteshamkhan5235@gmail.com)
 
 </div>
 
