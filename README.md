@@ -39,7 +39,7 @@
 <br />
 
 <!-- ==================== SYSTEM PROFILE & GITHUB-HOSTED GIF ==================== -->
-## ⚡ `whoami` — System Architecture & Developer Identity
+##  `whoami` — System Architecture & Developer Identity
 
 <img align="right" alt="Coding Animation" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
@@ -52,7 +52,7 @@ Hi, I'm **Ahtesham Khan** — an **Electrical & Electronics Engineering (EEE)** 
 ```javascript
 const AhteshamKhan = {
     location: "India 🇮🇳",
-    degree: "B.E. Electrical & Electronics Engineering (PSNCET)",
+    degree: "B.E. Electrical & Electronics Engineering ",
     ambassador: "Google Student Ambassador 2026 (GID: 16088)",
     architecture: {
         frontend: ["React.js", "Vite", "TailwindCSS", "HTML5", "CSS3", "Context API"],
